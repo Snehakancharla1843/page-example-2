@@ -1,0 +1,11 @@
+ID,request_ID,day,hours,reason,createdAt,createdBy,modifiedAt,modifiedBy
+LD001,LR001,2025-01-10,8,Family vacation,2025-01-01T09:20:00Z,system,2025-01-02T10:30:00Z,manager1
+LD002,LR001,2025-01-11,8,Family vacation,2025-01-01T09:20:00Z,system,2025-01-02T10:30:00Z,manager1
+LD003,LR001,2025-01-12,8,Family vacation,2025-01-01T09:20:00Z,system,2025-01-02T10:30:00Z,manager1
+LD004,LR002,2025-02-03,8,Fever and cold,2025-02-02T08:50:00Z,system,2025-02-02T14:20:00Z,manager1
+LD005,LR002,2025-02-04,8,Fever and cold,2025-02-02T08:50:00Z,system,2025-02-02T14:20:00Z,manager1
+LD006,LR003,2025-03-18,8,Personal work,2025-03-10T11:05:00Z,system,2025-03-11T09:10:00Z,manager2
+LD007,LR004,2025-04-01,8,Planned trip,2025-03-20T16:45:00Z,employee,2025-03-20T16:45:00Z,employee
+LD008,LR004,2025-04-02,8,Planned trip,2025-03-20T16:45:00Z,employee,2025-03-20T16:45:00Z,employee
+LD009,LR005,2025-04-22,8,Sick leave,2025-04-21T10:10:00Z,employee,2025-04-21T10:10:00Z,employee
+LD010,LR005,2025-04-23,8,Sick leave,2025-04-21T10:10:00Z,employee,2025-04-21T10:10:00Z,employee

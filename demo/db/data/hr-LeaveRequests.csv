@@ -1,0 +1,6 @@
+ID,employeeId,employeeName,leaveType,fromDate,toDate,status,managerComment,createdAt,createdBy,modifiedAt,modifiedBy
+LR001,EMP1001,Ananya Sharma,Vacation,2025-01-10,2025-01-15,approved,Enjoy your vacation,2025-01-01T09:15:00Z,system,2025-01-02T10:30:00Z,manager1
+LR002,EMP1002,Rahul Verma,Sick,2025-02-03,2025-02-05,approved,Get well soon,2025-02-02T08:45:00Z,system,2025-02-02T14:20:00Z,manager1
+LR003,EMP1003,Neha Patel,Casual,2025-03-18,2025-03-18,rejected,Insufficient leave balance,2025-03-10T11:00:00Z,system,2025-03-11T09:10:00Z,manager2
+LR004,EMP1004,Arjun Reddy,Vacation,2025-04-01,2025-04-10,submitted,,2025-03-20T16:40:00Z,employee,2025-03-20T16:40:00Z,employee
+LR005,EMP1005,Priya Singh,Sick,2025-04-22,2025-04-23,draft,,2025-04-21T10:05:00Z,employee,2025-04-21T10:05:00Z,employee
